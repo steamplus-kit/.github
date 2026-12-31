@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate profile assets
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Required files present
+        run: |
+          test -f profile/README.md
+          test -f profile/assets/banner.svg
+          test -f profile/assets/divider.svg
+          echo "profile files ok"
+
+      - name: Validate SVG is well-formed XML
+        run: |
+          for f in profile/assets/*.svg; do
+            python3 -c "import sys, xml.etree.ElementTree as ET; ET.parse(sys.argv[1]); print('ok', sys.argv[1])" "$f"
+          done
+
+      - name: Summary
+        run: echo "SteamPlus profile CI passed"
