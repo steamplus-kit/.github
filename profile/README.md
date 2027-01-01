@@ -51,44 +51,65 @@
 
 ## 生态仓库
 
+> 🌐 完整可检索产品目录与架构图：<https://steamplus.cn/products/> · 📋 路线图：[`ROADMAP.md`](https://github.com/steamplus-kit/.github/blob/main/ROADMAP.md)
+
 **核心扩展与基础设施**
 
 | 仓库 | 说明 |
 | :--- | :--- |
 | [SteamPlus-Crx](https://github.com/steamplus-kit/SteamPlus-Crx) | **SteamPlus 主扩展仓库**（Chrome / Edge MV3，TypeScript） |
-| [steamplus-site](https://github.com/steamplus-kit/steamplus-site) | SteamPlus 官网源码（steamplus.cn） |
+| [steamplus-site](https://github.com/steamplus-kit/steamplus-site) | SteamPlus 官网源码（steamplus.cn，含 `/products/` 生态索引页） |
 | [steam-scriptcat-scripts](https://github.com/steamplus-kit/steam-scriptcat-scripts) | Steam 用户增强脚本合集（ScriptCat / Tampermonkey / GreasyFork） |
 | [steam-namespace](https://github.com/steamplus-kit/steam-namespace) | 用户脚本依赖与共享库分发（`@require` / `@resource`） |
 
-**桌面应用与工具**
+**AI、数据与开发者基建**
 
 | 仓库 | 说明 |
 | :--- | :--- |
-| [steam-game-hub](https://github.com/steamplus-kit/steam-game-hub) | Steam 游戏库与消费分析桌面应用（Tauri 2 + React 19 + TypeScript） |
+| [steam-mcp-server](https://github.com/steamplus-kit/steam-mcp-server) | 独立 Steam MCP Server：库存 / 比价 / 史低 / 成就 / 家庭库等 10 个工具，支持 Claude / Cursor 与浏览器桥 |
+| [steam-sdk](https://github.com/steamplus-kit/steam-sdk) | 统一数据访问 SDK（TypeScript / Go / Python 三语言绑定，`steam-python-tools` 核心能力已迁入） |
+| [steam-ai-agent](https://github.com/steamplus-kit/steam-ai-agent) | Steam AI 对话智能体用户脚本与 sctl 本地 MCP 桥接 |
 | [steamfolio](https://github.com/steamplus-kit/steamfolio) | 原生 GPU 加速 Rust 桌面应用（GPUI）与 MCP Server，游戏库整理 |
-| [steam-insight](https://github.com/steamplus-kit/steam-insight) | 游戏数据分析与时长跟踪客户端（Go + NSGo，本地存储，跨平台） |
-| [steam-python-tools](https://github.com/steamplus-kit/steam-python-tools) | Python 命令行工具集（价格分析、SteamDB 解析、合集同步、封面下载） |
 
-**脚本模块与站点插件**
+**促销推送、CLI 与自动化分发**
+
+| 仓库 | 说明 |
+| :--- | :--- |
+| [steam-price-alert](https://github.com/steamplus-kit/steam-price-alert) | Steam 降价 / 促销 / 免费游戏订阅推送（Telegram Bot + Discord Webhook + RSS，支持愿望单与阈值订阅） |
+| [steamplus](https://github.com/steamplus-kit/steamplus) | `steamplus` 命令行工具（Go）：价格 / 史低 / 库存 / 成就 / 愿望单 / 促销，支持 JSON 输出与 brew/scoop 安装 |
+| [steamplus-price-action](https://github.com/steamplus-kit/steamplus-price-action) | Steam 降价监控 GitHub Action：CI 中检查关注游戏降价并输出 Step Summary |
+| [homebrew-tap](https://github.com/steamplus-kit/homebrew-tap) | 官方 Homebrew Tap 与 Scoop 软件桶（`brew install steamplus-kit/tap/steamplus`） |
+| [steamlive-site](https://github.com/steamplus-kit/steamlive-site) | SteamLive 公开促销信息聚合站（零依赖 Node.js + SQLite） |
+
+**桌面应用与网页工具**
+
+| 仓库 | 说明 |
+| :--- | :--- |
+| [steam-replay](https://github.com/steamplus-kit/steam-replay) | Steam 年度回顾生成器（纯前端本地解析 / 书签抓取，一键生成分享长图与回顾链接）· [在线体验](https://steamplus-kit.github.io/steam-replay/) |
+| [steam-game-hub](https://github.com/steamplus-kit/steam-game-hub) | Steam 游戏库与消费分析桌面应用（Tauri 2 + React 19 + TypeScript） |
+| [steam-insight](https://github.com/steamplus-kit/steam-insight) | 游戏数据分析与时长跟踪客户端（Go + NSGo，本地存储，跨平台） |
+| [steam-python-tools](https://github.com/steamplus-kit/steam-python-tools) | Python 命令行工具集（ITAD 价格分析、SteamDB 解析、合集同步、封面下载） |
+| [steam-web-tools](https://github.com/steamplus-kit/steam-web-tools) | Steam / 游戏平台离线网页小工具合集 |
+
+**脚本模块、站点插件与客户端二创**
 
 | 仓库 | 说明 |
 | :--- | :--- |
 | [steam-market-enhancer](https://github.com/steamplus-kit/steam-market-enhancer) | 社区市场交易增强脚本 |
-| [steam-ai-agent](https://github.com/steamplus-kit/steam-ai-agent) | Steam AI 对话智能体用户脚本与 MCP 桥接 |
 | [steam-social-nexus](https://github.com/steamplus-kit/steam-social-nexus) | 好友动态与社交中心、社交分析仪表板 |
-| [steam-badge-atlas](https://github.com/steamplus-kit/steam-badge-atlas) | 徽章图鉴与资产视图 |
+| [steam-badge-atlas](https://github.com/steamplus-kit/steam-badge-atlas) | Steam 徽章分析交易增强（价值评估与合卡/卖卡收益计算） |
 | [steam-tidy](https://github.com/steamplus-kit/steam-tidy) | Steam 整理助手（批量忽略厂商、愿望单清理等） |
 | [steam-keyscan-dumper](https://github.com/steamplus-kit/steam-keyscan-dumper) | 一键刮 Key 与批量激活脚本 |
 | [steam-psplus-overlay](https://github.com/steamplus-kit/steam-psplus-overlay) | 商店页面展示游戏 PS Plus 档位状态 |
-| [steamlive-site](https://github.com/steamplus-kit/steamlive-site) | SteamLive 公开促销信息聚合站（零依赖 Node.js + SQLite） |
-| [steam-web-tools](https://github.com/steamplus-kit/steam-web-tools) | Steam / 游戏平台离线网页小工具合集 |
 | [gamevault-millennium-plugins](https://github.com/steamplus-kit/gamevault-millennium-plugins) | Steam 客户端 Millennium 插件（封面收藏与数据分析） |
-| [gamevault-nsgo-client](https://github.com/steamplus-kit/gamevault-nsgo-client) | GameVault NSGO 客户端（Go） |
+| [gamevault-nsgo-client](https://github.com/steamplus-kit/gamevault-nsgo-client) | GameVault NSGO 客户端（Go + NSGo 原生 UI） |
 | [gamevault-decky-plugins](https://github.com/steamplus-kit/gamevault-decky-plugins) | Steam Deck Decky 插件 |
 
 ## 链接
 
 - 官网下载：<https://steamplus.cn>
+- 开源生态目录：<https://steamplus.cn/products/>
+- 生态路线图：<https://github.com/steamplus-kit/.github/blob/main/ROADMAP.md>
 - 安装指南：<https://steamplus.cn/help/>
 - 问题反馈：<https://steamplus.cn/feedback/> · [GitHub Issues](https://github.com/steamplus-kit/SteamPlus-Crx/issues)
 - 邮件联系：<healer2047@sina.com>
