@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="SteamPlus — Steam 浏览器扩展增强套件">
-  <title>SteamPlus — Steam 浏览器扩展增强套件</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="SteamPlus — 开源 Steam 商店与社区增强扩展">
+  <title>SteamPlus — 开源 Steam 商店与社区增强扩展</title>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#040913"/>
@@ -120,9 +120,9 @@
 
     <!-- chip -->
     <g font-family="'JetBrains Mono', 'SF Mono', Menlo, Consolas, monospace">
-      <rect x="408" y="74" width="384" height="30" rx="15" fill="#5eead4" fill-opacity="0.06" stroke="#5eead4" stroke-opacity="0.30"/>
-      <circle cx="434" cy="89" r="3.4" fill="#5eead4"/>
-      <text x="448" y="93" font-size="11.5" letter-spacing="1.1" fill="#bad2ea">STEAMKIT → STEAMPLUS · UPGRADE IN PROGRESS</text>
+      <rect x="412" y="74" width="376" height="30" rx="15" fill="#5eead4" fill-opacity="0.06" stroke="#5eead4" stroke-opacity="0.30"/>
+      <circle cx="437" cy="89" r="3.4" fill="#5eead4"/>
+      <text x="452" y="93" font-size="11.5" letter-spacing="1.1" fill="#bad2ea">OPEN SOURCE · 35 MODULES · 113 SWITCHES</text>
     </g>
 
     <!-- wordmark -->
@@ -130,16 +130,16 @@
     <text x="600" y="206" text-anchor="middle" font-family="'Space Grotesk', Inter, 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-1.5" fill="url(#g-title)">SteamPlus</text>
 
     <!-- tagline -->
-    <text x="600" y="247" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="20.5" fill="#bad2ea">Steam 浏览器扩展增强套件 —— 游戏库 · 市场 · 社交 · AI 助手</text>
+    <text x="600" y="247" text-anchor="middle" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="20" fill="#bad2ea">Chrome / Edge 开源增强扩展 —— 按需开关 · 自动检查更新 · 本地运行</text>
 
     <!-- pills -->
     <g font-family="Inter, 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="12.5" font-weight="600">
-      <rect x="382" y="268" width="132" height="32" rx="16" fill="#66c0f4" fill-opacity="0.08" stroke="#66c0f4" stroke-opacity="0.30"/>
-      <text x="448" y="289" text-anchor="middle" fill="#66c0f4">脚本套装</text>
-      <rect x="526" y="268" width="148" height="32" rx="16" fill="#8b5cf6" fill-opacity="0.08" stroke="#8b5cf6" stroke-opacity="0.34"/>
-      <text x="600" y="289" text-anchor="middle" fill="#b9a6ff">客户端面板</text>
-      <rect x="686" y="268" width="132" height="32" rx="16" fill="#5eead4" fill-opacity="0.08" stroke="#5eead4" stroke-opacity="0.30"/>
-      <text x="752" y="289" text-anchor="middle" fill="#7ff0dd">本地运行</text>
+      <rect x="372" y="268" width="124" height="32" rx="16" fill="#66c0f4" fill-opacity="0.08" stroke="#66c0f4" stroke-opacity="0.30"/>
+      <text x="434" y="289" text-anchor="middle" fill="#66c0f4">开源扩展</text>
+      <rect x="508" y="268" width="132" height="32" rx="16" fill="#8b5cf6" fill-opacity="0.08" stroke="#8b5cf6" stroke-opacity="0.34"/>
+      <text x="574" y="289" text-anchor="middle" fill="#b9a6ff">按需开关</text>
+      <rect x="652" y="268" width="176" height="32" rx="16" fill="#5eead4" fill-opacity="0.08" stroke="#5eead4" stroke-opacity="0.30"/>
+      <text x="740" y="289" text-anchor="middle" fill="#7ff0dd">本地运行 · 0 上传</text>
     </g>
 
     <rect width="1200" height="340" fill="url(#vignette)"/>

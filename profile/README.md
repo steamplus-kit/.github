@@ -1,69 +1,102 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/steamplus-kit/.github/main/profile/assets/banner.svg" width="100%" alt="SteamPlus — Steam 浏览器扩展增强套件">
+<img src="https://raw.githubusercontent.com/steamplus-kit/.github/main/profile/assets/banner.svg" width="100%" alt="SteamPlus — 开源 Steam 商店与社区增强扩展">
 
 [![官网](https://img.shields.io/badge/官网-steamplus.cn-66c0f4?style=for-the-badge&labelColor=040913&logo=googlechrome&logoColor=white)](https://steamplus.cn)
-[![社区站](https://img.shields.io/badge/社区站-steamkit.cn-5eead4?style=for-the-badge&labelColor=040913&logo=steam&logoColor=white)](https://www.steamkit.cn)
-[![原扩展站](https://img.shields.io/badge/原扩展站-steamkit.steamvault.cn-8b5cf6?style=for-the-badge&labelColor=040913)](https://steamkit.steamvault.cn/)
+[![当前版本](https://img.shields.io/badge/当前版本-v3.2.0-5eead4?style=for-the-badge&labelColor=040913)](https://steamplus.cn/help/)
+[![开源协议](https://img.shields.io/badge/License-MIT_/_GPL--3.0-8b5cf6?style=for-the-badge&labelColor=040913)](https://github.com/steamplus-kit/SteamPlus-Crx/blob/main/LICENSE)
 [![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Forgs%2Fsteamplus-kit&query=public_repos&label=Repositories&style=for-the-badge&logo=github&color=f6c453&labelColor=040913)](https://github.com/steamplus-kit?tab=repositories)
 
 <img src="https://raw.githubusercontent.com/steamplus-kit/.github/main/profile/assets/divider.svg" width="100%" alt="">
 
 </div>
 
-> **SteamKit 已正式升级为 SteamPlus。** 品牌迁移与官网构筑中：新站开放前，原 SteamKit 扩展站照常运行，已安装用户的使用与更新不受影响。
+> **SteamPlus 开源扩展已正式上线（v3.2.0）。** 由原 SteamKit 浏览器扩展升级而来：**35 个功能模块、113 项独立开关**，本地安装包现已开放下载并支持自动检查更新；Chrome / Edge 应用商店版本筹备中。
 
 ## 关于 SteamPlus
 
-**SteamPlus** 是面向 Steam 浏览器体验的一站式增强套件，由原 **SteamKit** 浏览器扩展升级而来。
+**SteamPlus** 是一款开源的 Steam 商店与社区增强浏览器扩展（Chrome / Edge，MV3）。每一个功能都有独立开关，按需启用、本地运行、数据零上传。
 
-它是一整套经过精选与调优的增强脚本，覆盖 Steam 商店、社区、游戏库、市场、好友、消费分析、家庭组、愿望单、AI 助手与徽章卡牌，并增强 SteamDB、Nexus Mods、Epic、EA 等第三方站点。全部脚本在浏览器本地运行，数据零上传。
+- **精细开关**：单功能、整模块或当前页面全部功能一键启停，共 **35 个模块 / 113 项开关**
+- **状态可见**：页面右下角状态条实时显示已启用、已加载功能与待刷新提示
+- **自动更新**：本地安装包内置更新检查与桌面通知，升级后无需重配开关
+- **完全开源**：MIT / GPL-3.0 双协议，源码与构建流程全部公开
 
-## 模块与能力
+## 快速安装（本地安装包）
 
-| 模块 | 能力 |
+在 Chrome / Edge 商店版上架前，**本地安装包是唯一官方发布形态**：
+
+1. 前往 [steamplus.cn](https://steamplus.cn) 点击「下载本地安装包」，获取 `SteamPlus-local.zip`
+2. 解压到一个固定文件夹（后续更新覆盖同名文件夹即可保留配置）
+3. 打开 `chrome://extensions`（Chrome）或 `edge://extensions`（Edge），浏览器版本需 **111 及以上**，开启右上角「开发者模式」
+4. 点击「加载已解压的扩展程序」，选中解压出的文件夹，刷新 Steam 页面即可使用
+
+详细教程与常见问题：[安装、更新与使用指南](https://steamplus.cn/help/)
+
+> - **不要同时开启同功能的独立用户脚本**（ScriptCat / Tampermonkey），避免重复注入导致面板叠加或数据错乱。
+> - 部分涉及账户或市场交易的功能（如批量激活、免费入库、重新上架）默认开启，可在设置中按需关闭。
+
+## 核心模块
+
+| 模块 | 覆盖能力 |
 | :--- | :--- |
-| **商店增强** `STORE ENHANCEMENT` | 游戏页信息强化 · 点数商店 · 愿望单分析 · 购物车与跨区比价 |
-| **市场与消费** `MARKET & SPENDING` | 市场增强 · 挂单聚合 · 自动重上架 · 消费分类统计与年度分析 |
-| **家庭库与游戏库** `FAMILY LIBRARY` | 家庭库分析 · 收藏分析 · 个人日历 · 年度回顾仪表板 |
-| **好友与徽章** `FRIENDS & BADGES` | 好友管理 · 社交仪表盘 · 徽章卡片视图 · 个人主页美化 |
+| **商店增强** `STORE` | 游戏库与愿望单分析 · 购物车比价 · 许可与消费分析 |
+| **社区与市场** `COMMUNITY` | 市场挂单聚合 · 徽章卡片视图 · 好友管理 · 动态与主页美化 |
 | **AI 游戏助手** `AI ASSISTANT` | AI 问答与点评 · 跨脚本数据协同 |
-| **第三方站点** `THIRD-PARTY` | SteamDB 增强 · Nexus Mods 中文化 · Epic 增强 · EA 增强 |
+| **第三方站点** `THIRD-PARTY` | SteamDB · Nexus Mods · Epic · EA · 杉果（Sonkwo）增强 |
+| **外接脚本模块** `EXTERNAL` | PS Plus 状态浮层 · Steam Tidy 整理助手 · KeyScanDumper 刮 Key 激活 |
+| **页面状态面板** `STATUS` | 右下角启用指示 · 需刷新提示 · 设置中心集中管理 |
 
-> 当前版本内置 **24** 个增强脚本。模块与脚本数量随版本演进，以 [steamplus.cn](https://steamplus.cn) 与 [原扩展站](https://steamkit.steamvault.cn/) 的实时清单为准。
+> 覆盖能力随版本演进，以 [steamplus.cn](https://steamplus.cn) 与 [SteamPlus-Crx](https://github.com/steamplus-kit/SteamPlus-Crx) 的实时说明为准。
 
-## 仓库
+## 生态仓库
+
+**核心扩展与基础设施**
 
 | 仓库 | 说明 |
 | :--- | :--- |
+| [SteamPlus-Crx](https://github.com/steamplus-kit/SteamPlus-Crx) | **SteamPlus 主扩展仓库**（Chrome / Edge MV3，TypeScript） |
+| [steamplus-site](https://github.com/steamplus-kit/steamplus-site) | SteamPlus 官网源码（steamplus.cn） |
 | [steam-scriptcat-scripts](https://github.com/steamplus-kit/steam-scriptcat-scripts) | Steam 用户增强脚本合集（ScriptCat / Tampermonkey / GreasyFork） |
-| [steam-namespace](https://github.com/steamplus-kit/steam-namespace) | 用户脚本依赖与数据分发库（`@require` / `@resource`） |
-| [steam-ai-agent](https://github.com/steamplus-kit/steam-ai-agent) | Steam AI 助手脚本模块 |
-| [steam-social-nexus](https://github.com/steamplus-kit/steam-social-nexus) | 社区与社交增强模块 |
+| [steam-namespace](https://github.com/steamplus-kit/steam-namespace) | 用户脚本依赖与共享库分发（`@require` / `@resource`） |
+
+**桌面应用与工具**
+
+| 仓库 | 说明 |
+| :--- | :--- |
+| [steam-game-hub](https://github.com/steamplus-kit/steam-game-hub) | Steam 游戏库与消费分析桌面应用（Tauri 2 + React 19 + TypeScript） |
+| [steamfolio](https://github.com/steamplus-kit/steamfolio) | 原生 GPU 加速 Rust 桌面应用（GPUI）与 MCP Server，游戏库整理 |
+| [steam-insight](https://github.com/steamplus-kit/steam-insight) | 游戏数据分析与时长跟踪客户端（Go + NSGo，本地存储，跨平台） |
+| [steam-python-tools](https://github.com/steamplus-kit/steam-python-tools) | Python 命令行工具集（价格分析、SteamDB 解析、合集同步、封面下载） |
+
+**脚本模块与站点插件**
+
+| 仓库 | 说明 |
+| :--- | :--- |
+| [steam-market-enhancer](https://github.com/steamplus-kit/steam-market-enhancer) | 社区市场交易增强脚本 |
+| [steam-ai-agent](https://github.com/steamplus-kit/steam-ai-agent) | Steam AI 对话智能体用户脚本与 MCP 桥接 |
+| [steam-social-nexus](https://github.com/steamplus-kit/steam-social-nexus) | 好友动态与社交中心、社交分析仪表板 |
 | [steam-badge-atlas](https://github.com/steamplus-kit/steam-badge-atlas) | 徽章图鉴与资产视图 |
-| [steam-market-enhancer](https://github.com/steamplus-kit/steam-market-enhancer) | 社区市场增强模块 |
-| [steamplus-dev](https://github.com/steamplus-kit/steamplus-dev) | 开发与构建工具链 |
-| [gamevault-millennium-plugins](https://github.com/steamplus-kit/gamevault-millennium-plugins) | GameVault Millennium 插件集 |
+| [steam-tidy](https://github.com/steamplus-kit/steam-tidy) | Steam 整理助手（批量忽略厂商、愿望单清理等） |
+| [steam-keyscan-dumper](https://github.com/steamplus-kit/steam-keyscan-dumper) | 一键刮 Key 与批量激活脚本 |
+| [steam-psplus-overlay](https://github.com/steamplus-kit/steam-psplus-overlay) | 商店页面展示游戏 PS Plus 档位状态 |
+| [steamlive-site](https://github.com/steamplus-kit/steamlive-site) | SteamLive 公开促销信息聚合站（零依赖 Node.js + SQLite） |
+| [steam-web-tools](https://github.com/steamplus-kit/steam-web-tools) | Steam / 游戏平台离线网页小工具合集 |
+| [gamevault-millennium-plugins](https://github.com/steamplus-kit/gamevault-millennium-plugins) | Steam 客户端 Millennium 插件（封面收藏与数据分析） |
 | [gamevault-nsgo-client](https://github.com/steamplus-kit/gamevault-nsgo-client) | GameVault NSGO 客户端（Go） |
-
-## 安装
-
-- **扩展版（推荐）**：从 [Edge 加载项商店](https://microsoftedge.microsoft.com/addons/detail/kgkpabhgjcdhkomffhhhkpebdiefkjfn) 一键安装，自动更新；或下载压缩包后以「加载已解压的扩展程序」方式加载。SteamPlus 正式版上线前，原 SteamKit 扩展继续可用。
-- **脚本版**：只装一两个脚本时，可通过 ScriptCat 直接安装本组织发布的用户脚本。
-
-> 扩展与同功能的独立用户脚本不要同时启用，避免重复注入。
+| [gamevault-decky-plugins](https://github.com/steamplus-kit/gamevault-decky-plugins) | Steam Deck Decky 插件 |
 
 ## 链接
 
-- 新官网（构筑中）：<https://steamplus.cn>
-- 社区站：<https://www.steamkit.cn>
-- 原扩展站：<https://steamkit.steamvault.cn/>
-- 联系：<healer2047@sina.com>
+- 官网下载：<https://steamplus.cn>
+- 安装指南：<https://steamplus.cn/help/>
+- 问题反馈：<https://steamplus.cn/feedback/> · [GitHub Issues](https://github.com/steamplus-kit/SteamPlus-Crx/issues)
+- 邮件联系：<healer2047@sina.com>
 
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/steamplus-kit/.github/main/profile/assets/divider.svg" width="100%" alt="">
 
-<sub>© 2026 SteamPlus · 由原 SteamKit 浏览器扩展升级而来 · 与 Valve / Steam 官方无关</sub>
+<sub>© 2027 SteamPlus 开源社区 · 由原 SteamKit 浏览器扩展升级而来 · 与 Valve / Steam 官方无关</sub>
 
 </div>
