@@ -60,7 +60,7 @@
 | 仓库 | 说明 |
 | :--- | :--- |
 | [SteamPlus-Crx](https://github.com/steamplus-kit/SteamPlus-Crx) | **SteamPlus 主扩展仓库**（Chrome / Edge MV3，TypeScript） |
-| [steamplus-site](https://github.com/steamplus-kit/steamplus-site) | SteamPlus 官网源码（steamplus.cn，含 `/products/` 生态索引页与 `/vision/` 开发者生态愿景页） |
+| [steamplus-site](https://github.com/steamplus-kit/steamplus-site) | SteamPlus 官网源码（steamplus.cn，含 `/products/` 生态索引页、`/vision/` 生态愿景页与 `/developers/` 开发者门户） |
 | [steam-scriptcat-scripts](https://github.com/steamplus-kit/steam-scriptcat-scripts) | Steam 用户增强脚本合集（ScriptCat / Tampermonkey / GreasyFork） |
 | [steam-namespace](https://github.com/steamplus-kit/steam-namespace) | 用户脚本依赖与共享库分发（`@require` / `@resource`） |
 | [steam-namespace-dist](https://github.com/steamplus-kit/steam-namespace-dist) | `steam-namespace` 版本化分发与 `.d.ts` 类型镜像（固定 tag + sha384 SRI 哈希，避免 `@main` 引用漂移） |
@@ -131,6 +131,7 @@
 - 开放 API 文档：<https://api.steamvault.cn/docs>（网关 <https://api.steamvault.cn>）
 - 生态路线图：<https://github.com/steamplus-kit/.github/blob/main/ROADMAP.md>
 - 安装指南：<https://steamplus.cn/help/>
+- 开发者门户：<https://steamplus.cn/developers/>（现有开发库指引 + 开发最佳实践 + 贡献流程）
 - 问题反馈：<https://steamplus.cn/feedback/> · [GitHub Issues](https://github.com/steamplus-kit/SteamPlus-Crx/issues)
 - 邮件联系：<healer2047@sina.com>
 

@@ -16,7 +16,7 @@
 | 脚本矩阵 | `steam-scriptcat-scripts`、`steam-tidy`、`steam-keyscan-dumper`、`steam-psplus-overlay` 等 | 独立用户脚本 |
 | 依赖底座 | `steam-namespace`（@require / 共享库） | |
 | 桌面 / Web 应用 | `steam-game-hub`（Tauri 2）、`steamfolio`（Rust GPUI）、`steam-insight`（Go）、`steam-python-tools`、`steam-web-tools`、`steamlive-site` | `steam-python-tools` 核心数据/分析模块已迁入 `steam-sdk/python` |
-| 官网 | `steamplus-site` → steamplus.cn（含 [`/products/` 开源生态索引页](https://steamplus.cn/products/) `/help` `/feedback`） | `/products/` 已发布香港静态服务器，每公开仓库一个锚点 |
+| 官网 | `steamplus-site` → steamplus.cn（含 [`/products/` 开源生态索引页](https://steamplus.cn/products/) [`/developers/` 开发者门户](https://steamplus.cn/developers/) `/vision` `/help` `/feedback`） | `/products/` 已发布香港静态服务器，每公开仓库一个锚点 |
 | AI / MCP 基建 | `steam-mcp-server`（独立 MCP Server）、`steam-ai-agent`（用户脚本与 sctl 桥） | MCP 桥接已复用独立化，另支持 `steam-sdk` Standalone 模式 |
 | 数据 SDK | `steam-sdk`（TS ESM 12 API + Go 12 方法 + Python 12 API 与迁移分析工具） | 已被 `steam-price-alert`、`steam-mcp-server` 实际依赖 |
 | 订阅推送 | `steam-price-alert`（Telegram Bot + Discord Webhook + RSS） | 已在本机对接 steamlive 常驻运行，公网 RSS 与订阅门户在线 |
@@ -137,10 +137,11 @@
 - **目标**：例子即文档——脚本模板、示例仓库、生态策展清单，降低第三方参与门槛。
 - **对标参考**：nsgo-dev 用 5 个开源游戏当引擎活教程。
 
-### P2-4 ⬜ 文档站与多语言 README
+### P2-4 🔨 文档站与多语言 README
 
 - **目标**：`SteamPlus-Crx` README 在 en / zh-CN 基础上扩到 5+ 语言；组织级文档站（VitePress / Docusaurus）承接教程与 API 文档。
 - **对标参考**：`nsgo` 主仓库 13 语言 README + 双主题 banner。
+- **进展（2027-01-02）**：官网开发者门户已上线：<https://steamplus.cn/developers/>——含 21 个公开仓库分层总览、主扩展 SteamPlus-Crx 构建指引（Bun / 三仓库并列布局 / 更新 feed 注入）、steam-namespace 共享库同步规范、用户脚本开发约定、桌面应用技术栈说明、开发最佳实践（分支 + PR、质量门禁前置、隐私红线、账户功能开关、按需注入、上游署名、发布纪律）与贡献流程；全站导航已接入。剩余：多语言 README 扩展、独立文档站承载教程与 API 全文。
 
 ---
 
