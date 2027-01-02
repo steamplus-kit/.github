@@ -5,6 +5,8 @@
 > 状态标记：⬜ 未开始 · 🔨 进行中（主体工程已完成，剩余外部凭据 / 网页确认项已注明） · ✅ 已完成
 >
 > 官网产品生态目录：<https://steamplus.cn/products/>（每个公开仓库一个锚点）
+>
+> 长期开发者生态愿景与对标 ASDM 的差距分析：[`ECOSYSTEM-VISION.md`](./ECOSYSTEM-VISION.md) · 官网愿景页 <https://steamplus.cn/vision/>
 
 ## 现状盘点（2027-01-01 更新）
 

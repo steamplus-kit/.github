@@ -51,7 +51,7 @@
 
 ## 生态仓库
 
-> 🌐 完整可检索产品目录与架构图：<https://steamplus.cn/products/> · 📋 路线图：[`ROADMAP.md`](https://github.com/steamplus-kit/.github/blob/main/ROADMAP.md)
+> 🌐 完整可检索产品目录与架构图：<https://steamplus.cn/products/> · 📋 路线图：[`ROADMAP.md`](https://github.com/steamplus-kit/.github/blob/main/ROADMAP.md) · 🧭 开发者生态愿景与共建蓝图：[`ECOSYSTEM-VISION.md`](https://github.com/steamplus-kit/.github/blob/main/ECOSYSTEM-VISION.md)（[官网愿景页](https://steamplus.cn/vision/)）
 
 **核心扩展与基础设施**
 
