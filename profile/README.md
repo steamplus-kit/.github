@@ -52,15 +52,18 @@
 ## 生态仓库
 
 > 🌐 完整可检索产品目录与架构图：<https://steamplus.cn/products/> · 📋 路线图：[`ROADMAP.md`](https://github.com/steamplus-kit/.github/blob/main/ROADMAP.md) · 🧭 开发者生态愿景与共建蓝图：[`ECOSYSTEM-VISION.md`](https://github.com/steamplus-kit/.github/blob/main/ECOSYSTEM-VISION.md)（[官网愿景页](https://steamplus.cn/vision/)）
+>
+> 当前组织公开仓库 **40 个**（2027-01-02 GitHub API 实测，含当日新增 12 个开发者基建与工具链仓库；实时清单以 [steamplus.cn/products/](https://steamplus.cn/products/) 与 GitHub 组织页为准），以下按方向列出全部开源项目。
 
 **核心扩展与基础设施**
 
 | 仓库 | 说明 |
 | :--- | :--- |
 | [SteamPlus-Crx](https://github.com/steamplus-kit/SteamPlus-Crx) | **SteamPlus 主扩展仓库**（Chrome / Edge MV3，TypeScript） |
-| [steamplus-site](https://github.com/steamplus-kit/steamplus-site) | SteamPlus 官网源码（steamplus.cn，含 `/products/` 生态索引页） |
+| [steamplus-site](https://github.com/steamplus-kit/steamplus-site) | SteamPlus 官网源码（steamplus.cn，含 `/products/` 生态索引页与 `/vision/` 开发者生态愿景页） |
 | [steam-scriptcat-scripts](https://github.com/steamplus-kit/steam-scriptcat-scripts) | Steam 用户增强脚本合集（ScriptCat / Tampermonkey / GreasyFork） |
 | [steam-namespace](https://github.com/steamplus-kit/steam-namespace) | 用户脚本依赖与共享库分发（`@require` / `@resource`） |
+| [steam-namespace-dist](https://github.com/steamplus-kit/steam-namespace-dist) | `steam-namespace` 版本化分发与 `.d.ts` 类型镜像（固定 tag + sha384 SRI 哈希，避免 `@main` 引用漂移） |
 
 **AI、数据与开发者基建**
 
@@ -69,7 +72,22 @@
 | [steam-mcp-server](https://github.com/steamplus-kit/steam-mcp-server) | 独立 Steam MCP Server：库存 / 比价 / 史低 / 成就 / 家庭库等 10 个工具，支持 Claude / Cursor 与浏览器桥 |
 | [steam-sdk](https://github.com/steamplus-kit/steam-sdk) | 统一数据访问 SDK（TypeScript / Go / Python 三语言绑定，`steam-python-tools` 核心能力已迁入） |
 | [steam-ai-agent](https://github.com/steamplus-kit/steam-ai-agent) | Steam AI 对话智能体用户脚本与 sctl 本地 MCP 桥接 |
+| [steam-mcp-suite](https://github.com/steamplus-kit/steam-mcp-suite) | 官方 5 包 MCP 服务矩阵（`@steamplus-kit/mcp-data` / `market` / `bridge` / `hosted` / `dev`，含只读、写护栏与离线开发） |
+| [steamplus-skills](https://github.com/steamplus-kit/steamplus-skills) | 官方开发 Agent Skills 矩阵：首批 8 个可用 Skill + 6 套共享 Specs（另 12 个 Skill 已建占位陆续实现），附 Release zip |
+| [steam-context](https://github.com/steamplus-kit/steam-context) | Steam 开发者上下文知识库：API/DOM 规约、6 套 Specs、端点与选择器字典与 [`llms.txt`](https://raw.githubusercontent.com/steamplus-kit/steam-context/main/llms.txt) |
+| [steamplus-npm](https://github.com/steamplus-kit/steamplus-npm) | `@steamplus-kit` npm 包族 monorepo（`@steamplus-kit/sdk` 与 `@steamplus-kit/mcp-kit`），当前经 GitHub Release `.tgz` 分发 |
 | [steamfolio](https://github.com/steamplus-kit/steamfolio) | 原生 GPU 加速 Rust 桌面应用（GPUI）与 MCP Server，游戏库整理 |
+
+**开发者工具链、模板与投稿接口**
+
+| 仓库 | 说明 |
+| :--- | :--- |
+| [spx](https://github.com/steamplus-kit/spx) | `spx` 开发者 CLI（包名 `@steamplus-kit/spx`，Release `v0.1.1`）：`init/dev/test/lint/build/publish/skill/mcp` 8 个子命令，零运行时依赖 |
+| [spx-publish-action](https://github.com/steamplus-kit/spx-publish-action) | GitHub 发布 Action（`uses: steamplus-kit/spx-publish-action@v1`）：封装 `spx` lint/test/build 门禁与 GitHub Release 幂等发布 |
+| [template-userscript](https://github.com/steamplus-kit/template-userscript) | 官方用户脚本 GitHub 模板：接入 `spx`、CI 检查与 Release 工作流 |
+| [template-webtool](https://github.com/steamplus-kit/template-webtool) | 官方纯前端网页工具 GitHub 模板：零构建器静态工程与标准 zip 打包 |
+| [template-mcp](https://github.com/steamplus-kit/template-mcp) | 官方 MCP Server GitHub 模板：零依赖 stdio JSON-RPC 服务骨架 |
+| [steamkit-market-api](https://github.com/steamplus-kit/steamkit-market-api) | `steamkit.cn` 机器投稿接口源码（`/api/dev` 已挂载生产）：Bearer Token 鉴权、两步上传，投稿一律进入人工待审队列，绝不自动上架 |
 
 **促销推送、CLI 与自动化分发**
 
@@ -80,6 +98,7 @@
 | [steamplus-price-action](https://github.com/steamplus-kit/steamplus-price-action) | Steam 降价监控 GitHub Action：CI 中检查关注游戏降价并输出 Step Summary |
 | [homebrew-tap](https://github.com/steamplus-kit/homebrew-tap) | 官方 Homebrew Tap 与 Scoop 软件桶（`brew install steamplus-kit/tap/steamplus`） |
 | [steamlive-site](https://github.com/steamplus-kit/steamlive-site) | SteamLive 公开促销信息聚合站（零依赖 Node.js + SQLite） |
+| [steamlive-api](https://github.com/steamplus-kit/steamlive-api) | SteamLive 开放开发者 API 网关（API Key 鉴权、配额限流、CORS 白名单、ETag 快照缓存）· 公网 HTTPS 网关已上线：[API 文档](https://api.steamvault.cn/docs) |
 
 **桌面应用与网页工具**
 
@@ -108,7 +127,8 @@
 ## 链接
 
 - 官网下载：<https://steamplus.cn>
-- 开源生态目录：<https://steamplus.cn/products/>
+- 开源生态目录：<https://steamplus.cn/products/> · 生态愿景页：<https://steamplus.cn/vision/>
+- 开放 API 文档：<https://api.steamvault.cn/docs>（网关 <https://api.steamvault.cn>）
 - 生态路线图：<https://github.com/steamplus-kit/.github/blob/main/ROADMAP.md>
 - 安装指南：<https://steamplus.cn/help/>
 - 问题反馈：<https://steamplus.cn/feedback/> · [GitHub Issues](https://github.com/steamplus-kit/SteamPlus-Crx/issues)

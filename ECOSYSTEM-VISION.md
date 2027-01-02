@@ -5,7 +5,7 @@
 > **官网展示页**：<https://steamplus.cn/vision/>
 > **公开对标范围**：MCP 官方生态与 SDK、Agent Skills 开放规范、npm 可信发布（provenance）与 GitHub Releases / Actions、`llms.txt` 上下文约定、主流开源开发者社区与公开工程平台的公开实践。
 >
-> **诚实声明**：现状基线来自 2027-01-02 的公开仓库、公开 API 与公开网页实测。当日已有一批从 0 到 1 的开发者基础设施完成开源发布（CLI、模板、发布 Action、API/DOM 知识库、首批 8 个可用 Skills 与 5 个域/开发向 MCP 包，详见 **§3.3**），SteamLive 开放 API 公网网关 <https://api.steamvault.cn>（含 `/docs` 与 `/healthz`）已上线 HTTPS 并通过公网验收。文中仍标注「**规划中**」「**愿景目标**」的能力均**尚未上线**；同时注意：公共远程托管 MCP 入口、`steamkit.cn` 自动同步接口与 npm registry 的 `@steamplus-kit` 包上架**目前均尚未上线**（相关包现通过 GitHub Release `.tgz` 分发）。
+> **诚实声明**：现状基线来自 2027-01-02 的公开仓库、公开 API 与公开网页实测。当日已有一批从 0 到 1 的开发者基础设施完成开源发布（CLI、模板、发布 Action、API/DOM 知识库、首批 8 个可用 Skills 与 5 个域/开发向 MCP 包，详见 **§3.3**），SteamLive 开放 API 公网网关 <https://api.steamvault.cn>（含 `/docs` 与 `/healthz`）已上线 HTTPS 并通过公网验收。文中仍标注「**规划中**」「**愿景目标**」的能力均**尚未上线**；同时注意：公共远程托管 MCP 入口与 npm registry 的 `@steamplus-kit` 包上架**目前均尚未上线**（相关包现通过 GitHub Release `.tgz` 分发）；`steamkit.cn` 机器投稿接口（[`steamkit-market-api`](https://github.com/steamplus-kit/steamkit-market-api)）源码已开源并挂载生产（`/api/dev` 已实测鉴权拦截），但**所有投稿一律进入人工待审核队列**（需开发者 Bearer Token，绝不免审自动上架）。
 
 ---
 
@@ -34,7 +34,7 @@
 
 截至 2027-01-02，SteamPlus / SteamKit 家族已有扎实的公开资产：
 
-- **GitHub 侧**：`steamplus-kit` 组织现有 **39 个公开仓库**（2027-01-02 GitHub API 实测，其中当日新增 11 个开发者工具链与 AI 资产公开仓），覆盖 MV3 浏览器扩展（`SteamPlus-Crx`）、用户脚本合集（`steam-scriptcat-scripts`）、三语言统一数据 SDK（`steam-sdk`，TS/Go/Python）、只读 MCP Server（`steam-mcp-server`，10 个工具 + Bridge 模式）与新增的 `spx` CLI、`steam-context`、`steamplus-skills`、`steam-mcp-suite`、`steamlive-api` 等开源底座。
+- **GitHub 侧**：`steamplus-kit` 组织现有 **40 个公开仓库**（2027-01-02 GitHub API 实测，其中当日新增 12 个开发者工具链与 AI 资产公开仓），覆盖 MV3 浏览器扩展（`SteamPlus-Crx`）、用户脚本合集（`steam-scriptcat-scripts`）、三语言统一数据 SDK（`steam-sdk`，TS/Go/Python）、只读 MCP Server（`steam-mcp-server`，10 个工具 + Bridge 模式）与新增的 `spx` CLI、`steam-context`、`steamplus-skills`、`steam-mcp-suite`、`steamlive-api`、`steamkit-market-api` 等开源底座。
 - **社区侧**：`steamkit.cn` 已上架 **43 款脚本**、**17 款在线工具**、**3 款旗舰应用**，累计展示安装量 **21,000+**，有 **8 位入驻作者**，并上线了投稿中心、作者主页、创作脉冲、权限说明与交互演示。
 - **外部标杆信号**：外部作者独立完成桌面应用 SteamFolio（自带 10 工具 MCP Server），证明独立开发者完全有能力做出高完成度产品并与平台共生。
 
@@ -124,14 +124,15 @@
 
 ### 3.3 从 0 到 1 已交付的开源补短板成果（2027-01-02 已发布）
 
-下列资产均已推送到公开 GitHub 组织 [`steamplus-kit`](https://github.com/steamplus-kit) 并实际跑通 CI、测试与 Release 制品下载校验；右列如实写出**尚未上线或仍为占位**的边界。
+下列资产均已推送到公开 GitHub 组织 [`steamplus-kit`](https://github.com/steamplus-kit) 并开源（除特别注明外均附经下载校验的 Release 制品）；右列如实写出**尚未上线或仍为占位**的边界。
 
 | 对应缺口 | 已开源发布的资产（可点击核验） | 当前边界与尚未上线部分 |
 | :--- | :--- | :--- |
-| **G1 / G6** CLI、模板与 CI | 开发者 CLI [`spx`](https://github.com/steamplus-kit/spx)（包名 `@steamplus-kit/spx`，Release [`v0.1.1`](https://github.com/steamplus-kit/spx/releases/tag/v0.1.1)，零外部运行时依赖，8 个子命令 `init/dev/test/lint/build/publish/skill/mcp`）；模板三仓 [`template-userscript`](https://github.com/steamplus-kit/template-userscript)、[`template-webtool`](https://github.com/steamplus-kit/template-webtool)、[`template-mcp`](https://github.com/steamplus-kit/template-mcp)（均已开启 GitHub Template 标记；`spx init --from-github` 也可直接拉取模板仓）；通用发布 Action [`spx-publish-action`](https://github.com/steamplus-kit/spx-publish-action)（支持 `uses: steamplus-kit/spx-publish-action@v1` 与固定版本 `v1.0.2`，CI 已实测通过） | npm registry 尚未上架，`spx` 通过 GitHub Release `.tgz` 安装；`steamkit.cn` 自动投稿 API 未开放，`spx publish --market` 只生成 `market-submission.json` 投稿草稿，不假报自动上架 |
+| **G1 / G6** CLI、模板与 CI | 开发者 CLI [`spx`](https://github.com/steamplus-kit/spx)（包名 `@steamplus-kit/spx`，Release [`v0.1.1`](https://github.com/steamplus-kit/spx/releases/tag/v0.1.1)，零外部运行时依赖，8 个子命令 `init/dev/test/lint/build/publish/skill/mcp`）；模板三仓 [`template-userscript`](https://github.com/steamplus-kit/template-userscript)、[`template-webtool`](https://github.com/steamplus-kit/template-webtool)、[`template-mcp`](https://github.com/steamplus-kit/template-mcp)（均已开启 GitHub Template 标记；`spx init --from-github` 也可直接拉取模板仓）；通用发布 Action [`spx-publish-action`](https://github.com/steamplus-kit/spx-publish-action)（支持 `uses: steamplus-kit/spx-publish-action@v1` 与固定版本 `v1.0.2`，CI 已实测通过） | npm registry 尚未上架，`spx` 通过 GitHub Release `.tgz` 安装；`spx` v0.1.1 与当前 Action 默认生成 `market-submission.json` 草稿，原生两步上传集成推进中（不假报上架） |
 | **G2** 开发 Skills、Specs 与知识库 | [`steamplus-skills`](https://github.com/steamplus-kit/steamplus-skills)（Release [`v0.1.0`](https://github.com/steamplus-kit/steamplus-skills/releases/tag/v0.1.0)）：6 套共享 Specs（`specs/`）+ 20 个 Skill 目录。**首批 8 个核心 Skill 已完整实现**（`status: ready`，含 `SKILL.md`、`INSTALL.md`、`README.md`、`skill.json`、`references/`、`scripts/`、`evals/cases.json`（各 3 条）并自动打包为 8 个 zip 配 `SHA256SUMS.txt`）；其余 12 个目录已建仓占位（`status: planned`）。机器可读知识库 [`steam-context`](https://github.com/steamplus-kit/steam-context)（Release `v1.0.0`，含 API/DOM 规约、端点与选择器 JSON 字典及 [`llms.txt`](https://raw.githubusercontent.com/steamplus-kit/steam-context/main/llms.txt)，索引 15 个链接实测全部可达） | 其余 12 个 Skill 当前仅为占位骨架（含 `SKILL.md`/`INSTALL.md`/`skill.json` 元信息），不能当作 ready 使用，后续按批次补齐 |
 | **G3** MCP 扩容与开发向 MCP | 新建独立公开仓 [`steam-mcp-suite`](https://github.com/steamplus-kit/steam-mcp-suite)（Release [`v0.1.0`](https://github.com/steamplus-kit/steam-mcp-suite/releases/tag/v0.1.0)，原仓 `steam-mcp-server` 未改动），含 5 个零外部依赖、带 `.d.ts` 的包：`@steamplus-kit/mcp-data`（20 只读工具）、`@steamplus-kit/mcp-market`（7 个只读行情/手续费/汇率工具）、`@steamplus-kit/mcp-bridge`（9 个工具，具备 L0/L1/L2 三级写护栏：默认 dry-run、一次性确认令牌、额度上限、熔断与审计）、`@steamplus-kit/mcp-hosted`（20 个工具的自托管 Streamable HTTP 服务，支持 Key 鉴权、RPM/日配额与 CORS 白名单）、`@steamplus-kit/mcp-dev`（8 个离线开发工具：API/DOM 规约检索、URL 与权限审计、`spx` 命令与发布 YAML 生成、限流预算估算） | **公网远程托管 MCP 入口尚未上线**，`mcp-hosted` 当前供用户自部署运行；实时浏览器 DOM 截图探针等高阶在线工具仍在路线图中 |
 | **G4** 开放数据 API 与共享库版本化 | 开源 API 网关源码 [`steamlive-api`](https://github.com/steamplus-kit/steamlive-api)（Release [`v0.1.0`](https://github.com/steamplus-kit/steamplive-api/releases/tag/v0.1.0)，MIT，零外部依赖：API Key 仅存哈希摘要、分钟/日/并发三层配额、精确 CORS 白名单、ETag 与快照缓存/陈旧降级、可选 `X-Relay-Token` 上游隔离）。配套部署方案与边缘中转脚本置于**私有部署仓**内部维护。共享库与 SDK：`@steamplus-kit/sdk` 与 `@steamplus-kit/mcp-kit`（仓 [`steamplus-npm`](https://github.com/steamplus-kit/steamplus-npm) Release `v0.1.0`）、`@steamplus-kit/steam-namespace`（仓 [`steam-namespace-dist`](https://github.com/steamplus-kit/steam-namespace-dist) Release `v1.0.0`，附 `.d.ts`、SRI 与 SemVer 锁定清单） | 开放 API 网关 **`https://api.steamvault.cn`** 已上线 HTTPS（6 域 SAN 证书、Key 鉴权、配额、CORS 白名单与 ETag/304 缓存均已公网实测通过，接口文档见 [`/docs`](https://api.steamvault.cn/docs)）；npm registry 的 `@steamplus-kit/*` 系列包尚未上架，现统一通过 GitHub Release `.tgz` 分发 |
+| **G5** 机器投稿接口与审核队列 | 机器投稿接口源码 [`steamkit-market-api`](https://github.com/steamplus-kit/steamkit-market-api)：`POST /api/dev/submissions` JSON 建单 + `/:id/artifact` 二进制附件两步上传、按 Token 限流、zip 路径穿越与压缩炸弹校验，另附老版 `spx` 桥接提交脚本 `tools/spx-market-submit.mjs`；`/api/dev` 路由已挂载 `steamkit.cn` 生产（无 Token 请求实测返回 401） | **绝不自动上架**：所有投稿进入现有后台人工待审核队列（`pending_review`）；开发者 Token 需服务端签发（自助申请入口未开放），当前未提供 GitHub Release 打包资产；`spx` v0.1.1 默认仍生成投稿草稿，新版原生集成与 `spx-publish-action` 支持推进中 |
 
 ---
 
@@ -230,7 +231,7 @@ spx test         # 内建权限最小化、@connect 外联覆盖、契约检查 
 # 3. 打包与发布（lint -> test -> 版本一致性 -> build 门禁后执行）
 spx publish --github --market steamkit.cn
 # 行为说明：--github 有 GITHUB_TOKEN 时真实上传 GitHub Release 并回验 SHA-256（无 token 或 --dry-run 时仅输出计划）；
-# --market 只生成本地投稿草稿 market-submission.json（status: "draft"），市场自动同步 API 尚未开放，不假报上架。
+# --market 在 spx v0.1.1 中只生成本地投稿草稿 market-submission.json（status: "draft"），不假报上架（机器投稿接口已挂载生产、需 Token 并进入人工待审）。
 # 注：Playwright 浏览器自动化测试与截图属于后续增强，当前 MVP 的 spx test 不包含截图功能。
 ```
 
